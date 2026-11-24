@@ -552,9 +552,18 @@ const worksData = {
       'images/cosplay/hsin-wig-after-3.jpg'
     ]
   },
+  'red-hood-worn': {
+    title: 'Rapi Red Hood',
+    meta: 'The finished look, worn',
+    description: '',
+    thumbs: false,
+    images: [
+      'images/cosplay/red-hood-worn-1.jpg'
+    ]
+  },
   'wig-qingxiao': {
     title: 'Qingxiao · Wig Styling',
-    meta: 'Before, after and worn',
+    meta: 'Before and after',
     description: '',
     thumbs: true,
     images: [
@@ -562,8 +571,7 @@ const worksData = {
       'images/cosplay/qingxiao-wig-before-2.jpg',
       'images/cosplay/qingxiao-wig-after-1.jpg',
       'images/cosplay/qingxiao-wig-after-2.jpg',
-      'images/cosplay/qingxiao-wig-after-3.jpg',
-      'images/cosplay/qingxiao-worn-1.jpg'
+      'images/cosplay/qingxiao-wig-after-3.jpg'
     ]
   },
   'wig-yae-miko': {
