@@ -1273,6 +1273,17 @@ const worksData = {
     description: 'How can layered color, built through highlighters and markers, communicate a personal, emotional response to an urban environment?<br><br>This piece merges two of Tokyo\'s most distinct districts into one image: Shibuya\'s crossings and commercial density folding into Kabukicho\'s entertainment sprawl. Neither is documented faithfully; the two are collapsed together, the city rebuilt from memory and feeling rather than observation.<br><br>Ink relief printmaking forms the base layer, giving the marks physical weight before color is added. Highlighter yellows and acid greens press against deep purples and blues; manga characters spill into the borders as architecture and cultural image blur. The layered marks build atmosphere the way memory does: not one clear image but an accumulation. Urban environment as emotional territory.',
     images: ['images/art/kabukicho-1.jpg']
   },
+  'maladaptation': {
+    title: 'Maladaptation',
+    meta: 'Lee, Chloe. <em>Maladaptation</em>. 2026. Polymer clay, acrylic paint, UV resin, silicone oil, and glass jar. 24 &times; 15 &times; 18 cm (H &times; W &times; D).',
+    description: 'What preservation retains in structure, it loses in function. Inspired by diaphonized specimens, I sculpted a chameleon from polymer clay and used acrylic paint to imitate the staining that reveals internal anatomy. Its once-changing coloration becomes permanently fixed, stripping away its ability to adapt. I positioned its body over the rim of a silicone oil-filled jar, suggesting an attempt to escape preservation.<br><br>This struggle reflects maladaptation, a response to an environment where its defining trait no longer serves it. UV resin continues to drip from its body, visually binding it to the conditions it resists.',
+    images: [
+      'images/art/maladaptation-1.jpg',
+      'images/art/maladaptation-2.jpg',
+      'images/art/maladaptation-3.jpg',
+      'images/art/maladaptation-4.jpg'
+    ]
+  },
   'specimen-of-absence': {
     title: 'Specimen of Absence',
     meta: 'Lee, Chloe. <em>Specimen of Absence</em>. 2025. Vitrine; Oil Pastel, Modelling Paste, Acrylic Paint, Found Objects. 60 × 45 × 30 cm (H × W × D).',
